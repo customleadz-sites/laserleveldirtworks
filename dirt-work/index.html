@@ -390,6 +390,12 @@
     .hero h1      { animation: fadeUp 0.6s ease 0.22s both; }
     .hero-sub     { animation: fadeUp 0.6s ease 0.34s both; }
     .hero-ctas    { animation: fadeUp 0.6s ease 0.46s both; }
+
+    /* QUALITY BLOCK (added 2026-11-30) */
+    .quality { background: var(--white); }
+    .quality .trust-item h3 { color: var(--dark); }
+    .quality .trust-item p { color: #555; }
+    .quality-intro { max-width: 640px; margin-top: 16px; color: #555; font-size: 1.02rem; line-height: 1.6; }
   </style>
 </head>
 <body>
@@ -412,7 +418,7 @@
     <div class="hero-content">
       <p class="hero-eyebrow">Arkansas River Valley's Trusted Dirt Work Contractor</p>
       <h1>Precision <em>Dirt Work</em>,<br />Leveling &amp; Grading</h1>
-      <p class="hero-sub">A licensed &amp; insured dirt work company for residential and commercial jobs — laser-guided grading, land leveling, building pads, gravel driveways, drainage, and quality fill dirt. Done level, done right, done clean.</p>
+      <p class="hero-sub"><strong>Your building is only as good as the pad under it.</strong> A licensed &amp; insured dirt work company for residential and commercial jobs — laser-guided grading, land leveling, building pads, gravel driveways, drainage, and quality fill dirt. Done level, done right, done clean.</p>
       <div class="hero-ctas">
         <a href="tel:4792231168" class="btn-primary">(479) 223-1168</a>
         <a href="#quote" class="btn-secondary">Get a Free Estimate</a>
@@ -586,6 +592,55 @@
     </div>
   </section>
 
+  <!-- QUALITY -->
+  <section class="quality" id="quality">
+    <div class="container">
+      <div class="why-header">
+        <p class="section-label">What's in the Job</p>
+        <h2 class="section-title">Your Building Is Only as Good<br />as the Pad Under It.</h2>
+        <p class="quality-intro">A low dirt quote usually gets low by leaving these steps out. Here is what goes into every pad and grade we build.</p>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-number">01</div>
+          <div class="why-divider"></div>
+          <h3>Compacted in Lifts</h3>
+          <p>Fill goes down in layers and each layer is compacted, so the base does not settle or crack what you build on top.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-number">02</div>
+          <div class="why-divider"></div>
+          <h3>Laser-Set Grade</h3>
+          <p>Elevation and slope are set with laser and GPS-guided equipment, not by eye, so your building sits level.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-number">03</div>
+          <div class="why-divider"></div>
+          <h3>Built to Drain</h3>
+          <p>The pad and the ground around it are sloped so water runs off instead of standing against your slab.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-number">04</div>
+          <div class="why-divider"></div>
+          <h3>Bad Soil Hauled Off</h3>
+          <p>Soft or unsuitable soil is dug out and trucked away, not buried under your pad.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-number">05</div>
+          <div class="why-divider"></div>
+          <h3>Cleanup Included</h3>
+          <p>Spoil and debris leave with us. The site is clean and ready for the next crew.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-number">06</div>
+          <div class="why-divider"></div>
+          <h3>Owner on the Machine</h3>
+          <p>The owner is on site running the equipment, and answers for the result.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- WHY US -->
   <section class="why-us" id="why-us">
     <div class="container">
@@ -713,7 +768,7 @@
             </div>
             <div class="contact-line">
               <span class="contact-line-label">Hours</span>
-              <span class="contact-line-value">Monday – Saturday: 7:00am – 7:00pm<br />Sunday: Closed</span>
+              <span class="contact-line-value">Monday – Friday: 7:00am – 7:00pm<br />Saturday &amp; Sunday: Closed</span>
             </div>
           </div>
           <a href="tel:4792231168" class="btn-primary">(479) 223-1168</a>
@@ -757,6 +812,10 @@
               </select>
             </div>
             <div class="form-group">
+              <label for="project_size">Project Type &amp; Size</label>
+              <input type="text" id="project_size" name="project_size" placeholder="e.g. 40x60 shop pad, 300 ft driveway" />
+            </div>
+            <div class="form-group">
               <label for="message">Project Details</label>
               <textarea id="message" name="message" placeholder="Tell us about your project — location, scope, timeline, any questions..."></textarea>
             </div>
@@ -796,7 +855,7 @@
     <div class="footer-info">
       <strong>Laser Level Dirt Works</strong> — owner-operated excavation, dirt work, land clearing &amp; demolition contractor<br />
       2810 S Arkansas Ave, Russellville, AR 72802<br />
-      Mon – Sat: 7:00am – 7:00pm &nbsp;|&nbsp; Sun: Closed
+      Mon – Fri: 7:00am – 7:00pm &nbsp;|&nbsp; Sat – Sun: Closed
     </div>
     <a class="footer-phone" href="tel:4792231168">(479) 223-1168</a>
     <div class="footer-copy">&copy; 2025 Laser Level Dirt Works. All rights reserved.</div>

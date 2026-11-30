@@ -390,6 +390,12 @@
     .hero h1      { animation: fadeUp 0.6s ease 0.22s both; }
     .hero-sub     { animation: fadeUp 0.6s ease 0.34s both; }
     .hero-ctas    { animation: fadeUp 0.6s ease 0.46s both; }
+
+    /* QUALITY BLOCK (added 2026-11-30) */
+    .quality { background: var(--white); }
+    .quality .trust-item h3 { color: var(--dark); }
+    .quality .trust-item p { color: #555; }
+    .quality-intro { max-width: 640px; margin-top: 16px; color: #555; font-size: 1.02rem; line-height: 1.6; }
   </style>
 </head>
 <body>
@@ -586,6 +592,55 @@
     </div>
   </section>
 
+  <!-- QUALITY -->
+  <section class="quality" id="quality">
+    <div class="container">
+      <div class="why-header">
+        <p class="section-label">What's in the Job</p>
+        <h2 class="section-title">Cleared Land You<br />Can Actually Use.</h2>
+        <p class="quality-intro">Some clearing bids stop at knocking it down and pushing it into a pile. Here is what is in every clearing job we do.</p>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-number">01</div>
+          <div class="why-divider"></div>
+          <h3>Cleared Clean</h3>
+          <p>Brush, undergrowth, thickets and small trees taken out with heavy equipment, on a single lot or on acreage.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-number">02</div>
+          <div class="why-divider"></div>
+          <h3>Hauled Off</h3>
+          <p>Everything we clear is hauled away. No burn piles left in the corner of your property.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-number">03</div>
+          <div class="why-divider"></div>
+          <h3>Graded After Clearing</h3>
+          <p>The ground is finish-graded with laser-guided equipment, so it is smooth and usable instead of rutted.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-number">04</div>
+          <div class="why-divider"></div>
+          <h3>Built to Drain</h3>
+          <p>Slopes are shaped and water is routed so freshly cleared ground does not wash out.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-number">05</div>
+          <div class="why-divider"></div>
+          <h3>Ready for What's Next</h3>
+          <p>Need a pad, a driveway or an access road after clearing? Same contractor, same job.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-number">06</div>
+          <div class="why-divider"></div>
+          <h3>Owner on the Machine</h3>
+          <p>The owner is on site running the equipment, and answers for the result.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- WHY US -->
   <section class="why-us" id="why-us">
     <div class="container">
@@ -713,7 +768,7 @@
             </div>
             <div class="contact-line">
               <span class="contact-line-label">Hours</span>
-              <span class="contact-line-value">Monday – Saturday: 7:00am – 7:00pm<br />Sunday: Closed</span>
+              <span class="contact-line-value">Monday – Friday: 7:00am – 7:00pm<br />Saturday &amp; Sunday: Closed</span>
             </div>
           </div>
           <a href="tel:4792231168" class="btn-primary">(479) 223-1168</a>
@@ -756,6 +811,10 @@
               </select>
             </div>
             <div class="form-group">
+              <label for="project_size">Project Type &amp; Size</label>
+              <input type="text" id="project_size" name="project_size" placeholder="e.g. 2 acres, thick brush" />
+            </div>
+            <div class="form-group">
               <label for="message">Project Details</label>
               <textarea id="message" name="message" placeholder="Tell us about your land — location, acreage, how thick the growth is, what you're clearing it for..."></textarea>
             </div>
@@ -795,7 +854,7 @@
     <div class="footer-info">
       <strong>Laser Level Dirt Works</strong> — owner-operated excavation, dirt work, land clearing &amp; demolition contractor<br />
       2810 S Arkansas Ave, Russellville, AR 72802<br />
-      Mon – Sat: 7:00am – 7:00pm &nbsp;|&nbsp; Sun: Closed
+      Mon – Fri: 7:00am – 7:00pm &nbsp;|&nbsp; Sat – Sun: Closed
     </div>
     <a class="footer-phone" href="tel:4792231168">(479) 223-1168</a>
     <div class="footer-copy">&copy; 2025 Laser Level Dirt Works. All rights reserved.</div>
